@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.receivify/receivify-mcp",
+  "title": "Receivify",
+  "description": "Non-custodial crypto payments: create invoices and payment links, check fees, coins and webhooks.",
+  "version": "1.0.0",
+  "websiteUrl": "https://receivify.io/mcp",
+  "repository": {
+    "url": "https://github.com/receivify/receivify-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://receivify.io/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer rcv_live_... API key from your Receivify dashboard",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
